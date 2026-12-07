@@ -25,8 +25,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Talya1412/Talya1412/output/github-snake-dark.svg?v=3">
-    <img src="https://raw.githubusercontent.com/Talya1412/Talya1412/output/github-snake.svg?v=3" width="100%" alt="snake animation over the contribution graph">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.webp">
+    <img src="assets/snake-light.webp" width="100%" alt="animated snake over the contribution grid">
   </picture>
 </p>
 
