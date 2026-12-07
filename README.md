@@ -1,4 +1,4 @@
-<p align="center"><samp>$ whoami</samp> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cursor-dark.svg"><img src="assets/cursor-light.svg" width="9" height="20" alt="" align="middle"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg"><img src="assets/whoami-light.svg" width="72" height="26" alt="$ whoami"></picture></p>
 
 <h1 align="center">talya</h1>
 
@@ -22,10 +22,10 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/bento-mobile-dark.svg?v=3">
-    <source media="(max-width: 600px)" srcset="assets/bento-mobile-light.svg?v=3">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg?v=3">
-    <img src="assets/bento-light.svg?v=3" width="100%" alt="bento grid: now, stack, focus and principles">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/bento-mobile-dark.svg?v=4">
+    <source media="(max-width: 600px)" srcset="assets/bento-mobile-light.svg?v=4">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg?v=4">
+    <img src="assets/bento-light.svg?v=4" width="100%" alt="bento grid: now, stack, focus and principles">
   </picture>
 </p>
 
