@@ -10,22 +10,22 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/~talya1412"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cta-npm-dark.svg">
-    <img src="assets/cta-npm-light.svg" width="172" height="56" alt="npm packages">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cta-npm-dark.svg?v=2">
+    <img src="assets/cta-npm-light.svg?v=2" width="172" height="56" alt="npm packages">
   </picture></a>
   &nbsp;&nbsp;
   <a href="https://pypi.org/user/Talya1412/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cta-pypi-dark.svg">
-    <img src="assets/cta-pypi-light.svg" width="108" height="56" alt="pypi packages">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cta-pypi-dark.svg?v=2">
+    <img src="assets/cta-pypi-light.svg?v=2" width="108" height="56" alt="pypi packages">
   </picture></a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/bento-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/bento-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg">
-    <img src="assets/bento-light.svg" width="100%" alt="bento grid: now, stack, focus and principles">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/bento-mobile-dark.svg?v=2">
+    <source media="(max-width: 600px)" srcset="assets/bento-mobile-light.svg?v=2">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg?v=2">
+    <img src="assets/bento-light.svg?v=2" width="100%" alt="bento grid: now, stack, focus and principles">
   </picture>
 </p>
 
