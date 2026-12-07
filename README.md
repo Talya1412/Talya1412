@@ -9,9 +9,15 @@
 </p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/~talya1412"><b>npm packages →</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://pypi.org/user/Talya1412/"><b>pypi →</b></a>
+  <a href="https://www.npmjs.com/~talya1412"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cta-npm-dark.png">
+    <img src="assets/cta-npm-light.png" width="172" height="56" alt="npm packages">
+  </picture></a>
+  &nbsp;&nbsp;
+  <a href="https://pypi.org/user/Talya1412/"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cta-pypi-dark.png">
+    <img src="assets/cta-pypi-light.png" width="108" height="56" alt="pypi packages">
+  </picture></a>
 </p>
 
 <p align="center">
