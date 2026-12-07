@@ -22,10 +22,10 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/bento-mobile-dark.svg?v=2">
-    <source media="(max-width: 600px)" srcset="assets/bento-mobile-light.svg?v=2">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg?v=2">
-    <img src="assets/bento-light.svg?v=2" width="100%" alt="bento grid: now, stack, focus and principles">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/bento-mobile-dark.svg?v=3">
+    <source media="(max-width: 600px)" srcset="assets/bento-mobile-light.svg?v=3">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg?v=3">
+    <img src="assets/bento-light.svg?v=3" width="100%" alt="bento grid: now, stack, focus and principles">
   </picture>
 </p>
 
