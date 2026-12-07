@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" fill="none" role="img" aria-label="Talya1412 — dev tools for fragile software supply chains">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#05070D"/><stop offset="0.55" stop-color="#0A1122"/><stop offset="1" stop-color="#070A12"/>
+  </linearGradient>
+  <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#DDF7FF"/><stop offset="1" stop-color="#67E8F9"/>
+  </linearGradient>
+  <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#22D3EE" stop-opacity="0.7"/>
+    <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="termBg" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#0B1322"/><stop offset="1" stop-color="#070C16"/>
+  </linearGradient>
+  <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#22D3EE" stop-opacity="0.34"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowV" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#A78BFA" stop-opacity="0.28900000000000003"/><stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowR" cx="0.5" cy="0.5" r="0.5">
+    <stop offset="0" stop-color="#FB7185" stop-opacity="0.15300000000000002"/><stop offset="1" stop-color="#FB7185" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+    <path d="M36 0H0V36" fill="none" stroke="#94A3B8" stroke-opacity="0.05" stroke-width="1"/>
+  </pattern>
+  <filter id="blur60" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="60"/></filter>
+  <filter id="blur18" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+  <filter id="termShadow" x="-20%" y="-20%" width="140%" height="150%">
+    <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000000" flood-opacity="0.55"/>
+  </filter>
+  <clipPath id="cardClip"><rect width="1200" height="420" rx="26"/></clipPath>
+  <style>
+    @keyframes drift1 { 0%,100% { transform: translate(0px,0px); } 50% { transform: translate(26px,-18px); } }
+    @keyframes drift2 { 0%,100% { transform: translate(0px,0px); } 50% { transform: translate(-30px,20px); } }
+    @keyframes blink { 0%,45% { opacity: 1; } 50%,95% { opacity: 0; } 100% { opacity: 1; } }
+    .d1 { animation: drift1 16s ease-in-out infinite; }
+    .d2 { animation: drift2 20s ease-in-out infinite; }
+    .cursor { animation: blink 1.15s steps(1) infinite; }
+  </style>
+</defs>
+<g clip-path="url(#cardClip)">
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <g class="d1"><ellipse cx="150" cy="20" rx="430" ry="300" fill="url(#glowC)"/></g>
+  <g class="d2"><ellipse cx="1010" cy="120" rx="400" ry="330" fill="url(#glowV)"/></g>
+  <ellipse cx="620" cy="440" rx="520" ry="240" fill="url(#glowR)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <path d="M0 421.5H1200" stroke="url(#rule)" stroke-opacity="0.6"/>
+</g>
+<g transform="translate(48,56)">
+  <rect width="286" height="34" rx="17" fill="rgba(34,211,238,0.08)" stroke="rgba(34,211,238,0.30)"/>
+  <circle cx="17" cy="17" r="3.5" fill="#22D3EE"/>
+  <text x="30" y="22" font-family="Inter, Segoe UI, system-ui, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2.4" fill="#7DD3FC">DEV TOOLS · MCP · AGENT INFRA</text>
+</g>
+<text x="48" y="196" font-family="Inter, Segoe UI, system-ui, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="2" fill="#22D3EE" opacity="0.35" filter="url(#blur18)">TALYA1412</text>
+<text x="48" y="196" font-family="Inter, Segoe UI, system-ui, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="2" fill="url(#nameGrad)">TALYA1412</text>
+<text x="48" y="242" font-family="Inter, Segoe UI, system-ui, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="23" fill="#9FB0C7">Dev tools for <tspan fill="#E8EEF9" font-weight="600">fragile software supply chains</tspan>.</text>
+<text x="48" y="272" font-family="Inter, Segoe UI, system-ui, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="17" fill="#64748B" letter-spacing="0.2">MCP infrastructure · repository health · release pipelines · agent guardrails</text>
+<g font-family="Inter, Segoe UI, system-ui, -apple-system, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600">
+  <g transform="translate(48,306)"><rect width="104" height="32" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)"/><text x="52" y="21" text-anchor="middle" fill="#C7D2E3">TypeScript</text></g>
+  <g transform="translate(162,306)"><rect width="58" height="32" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)"/><text x="29" y="21" text-anchor="middle" fill="#C7D2E3">Go</text></g>
+  <g transform="translate(230,306)"><rect width="82" height="32" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)"/><text x="41" y="21" text-anchor="middle" fill="#C7D2E3">Python</text></g>
+  <g transform="translate(322,306)"><rect width="64" height="32" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)"/><text x="32" y="21" text-anchor="middle" fill="#C7D2E3">Rust</text></g>
+</g>
+<clipPath id="avClip"><circle cx="66" cy="366" r="18"/></clipPath>
+<image href="data:image/jpeg;base64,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" x="48" y="348" width="36" height="36" clip-path="url(#avClip)" opacity="0.95"/>
+<circle cx="66" cy="366" r="18.5" fill="none" stroke="rgba(34,211,238,0.55)" stroke-width="1.5"/>
+<text x="94" y="373" font-family="JetBrains Mono, SFMono-Regular, Cascadia Code, Consolas, Liberation Mono, Menlo, monospace" font-size="14" fill="#64748B" letter-spacing="0.4">↗ github.com/Talya1412</text>
+<g transform="translate(676,60)" filter="url(#termShadow)">
+  <rect width="476" height="300" rx="16" fill="url(#termBg)" stroke="rgba(255,255,255,0.10)"/>
+  <rect width="476" height="42" rx="16" fill="rgba(255,255,255,0.03)"/>
+  <rect y="26" width="476" height="16" fill="rgba(255,255,255,0.03)"/>
+  <line x1="0" y1="42" x2="476" y2="42" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="20" cy="21" r="5.5" fill="#FB7185"/><circle cx="38" cy="21" r="5.5" fill="#FBBF24"/><circle cx="56" cy="21" r="5.5" fill="#A3E635"/>
+  <text x="76" y="26" font-family="JetBrains Mono, SFMono-Regular, Cascadia Code, Consolas, Liberation Mono, Menlo, monospace" font-size="12" fill="#64748B">talya@dev — zsh</text>
+  <g font-family="JetBrains Mono, SFMono-Regular, Cascadia Code, Consolas, Liberation Mono, Menlo, monospace" font-size="16">
+    <text x="20" y="82" fill="#22D3EE">$</text><text x="42" y="82" fill="#E2E8F0">npx repomark .</text>
+    <text x="42" y="110" fill="#4ADE80">✔</text><text x="64" y="110" fill="#94A3B8">87/100 · 42 signals · offline</text>
+    <text x="20" y="146" fill="#22D3EE">$</text><text x="42" y="146" fill="#E2E8F0">npx mcpdoctor-audit</text>
+    <text x="42" y="174" fill="#FBBF24">⚠</text><text x="64" y="174" fill="#94A3B8">7 servers · 2 stale · pinned</text>
+    <text x="20" y="210" fill="#22D3EE">$</text><text x="42" y="210" fill="#E2E8F0">gh repo list --limit 100</text>
+    <text x="42" y="238" fill="#94A3B8">30 repos · 244 PRs merged</text>
+    <text x="20" y="274" fill="#22D3EE">$</text>
+    <rect class="cursor" x="42" y="260" width="9" height="17" fill="#67E8F9"/>
+  </g>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="419" rx="25.5" stroke="rgba(255,255,255,0.14)"/>
+</svg>
