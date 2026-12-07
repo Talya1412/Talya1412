@@ -1,4 +1,4 @@
-<p align="center"><samp>$ whoami</samp></p>
+<p align="center"><samp>$ whoami</samp> <picture><source media="(prefers-color-scheme: dark)" srcset="assets/cursor-dark.svg"><img src="assets/cursor-light.svg" width="9" height="20" alt="" align="middle"></picture></p>
 
 <h1 align="center">talya</h1>
 
@@ -10,22 +10,22 @@
 
 <p align="center">
   <a href="https://www.npmjs.com/~talya1412"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cta-npm-dark.png">
-    <img src="assets/cta-npm-light.png" width="172" height="56" alt="npm packages">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cta-npm-dark.svg">
+    <img src="assets/cta-npm-light.svg" width="172" height="56" alt="npm packages">
   </picture></a>
   &nbsp;&nbsp;
   <a href="https://pypi.org/user/Talya1412/"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cta-pypi-dark.png">
-    <img src="assets/cta-pypi-light.png" width="108" height="56" alt="pypi packages">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cta-pypi-dark.svg">
+    <img src="assets/cta-pypi-light.svg" width="108" height="56" alt="pypi packages">
   </picture></a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/bento-mobile-dark.png">
-    <source media="(max-width: 600px)" srcset="assets/bento-mobile-light.png">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.png">
-    <img src="assets/bento-light.png" width="100%" alt="bento grid: now, stack, focus and principles">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/bento-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/bento-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg">
+    <img src="assets/bento-light.svg" width="100%" alt="bento grid: now, stack, focus and principles">
   </picture>
 </p>
 
