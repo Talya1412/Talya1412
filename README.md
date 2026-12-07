@@ -64,6 +64,7 @@ I build small, sharp tools that make those failures <b>legible</b>: local-first,
 | **[nvidia-rtx-ota-export](https://github.com/Talya1412/nvidia-rtx-ota-export)** | Tracks, verifies and packages the newest NVIDIA DLSS / Streamline DLLs. | PowerShell |
 | **[kornol-ears](https://github.com/Talya1412/kornol-ears)** | Realtime Discord voice sidecar — listens, speaks, reports back. | Node.js |
 | **[agy-byom](https://github.com/Talya1412/agy-byom)** *(fork)* | BYOM gateway for Google Antigravity — upstream contributions. | Go |
+| **[talya-muse-connector](https://github.com/Talya1412/talya-muse-connector)** | Personal Pinterest connector site and privacy policy. | HTML |
 | **[completeDiscordQuest](https://github.com/Talya1412/completeDiscordQuest)** *(fork)* | Vencord quest automation with captcha solving and reward-code capture. | TypeScript |
 
 <sub>Plus 15 private experiments — release pipelines, game-tech automation and agent infrastructure.</sub>
