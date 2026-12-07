@@ -16,6 +16,8 @@
 
 <p align="center">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/bento-mobile-dark.png">
+    <source media="(max-width: 600px)" srcset="assets/bento-mobile-light.png">
     <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.png">
     <img src="assets/bento-light.png" width="100%" alt="bento grid: now, stack, focus and principles">
   </picture>
@@ -25,6 +27,8 @@
 
 <p align="center">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/snake-mobile-dark.webp">
+    <source media="(max-width: 600px)" srcset="assets/snake-mobile-light.webp">
     <source media="(prefers-color-scheme: dark)" srcset="assets/snake-dark.webp">
     <img src="assets/snake-light.webp" width="100%" alt="animated snake over the contribution grid">
   </picture>
