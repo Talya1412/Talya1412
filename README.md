@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.webp" width="100%" alt="talya — dev tools for fragile systems">
+  <img src="assets/hero.webp?v=2" width="100%" alt="talya — dev tools for fragile systems">
 </p>
 
 <p align="center">
